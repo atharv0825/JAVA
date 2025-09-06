@@ -1,0 +1,4 @@
+
+public Basics {
+    static int 
+}

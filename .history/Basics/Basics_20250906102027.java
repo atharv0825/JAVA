@@ -1,0 +1,32 @@
+
+public class Basics {
+    static int x = 10;
+
+    static class Hello {  // static nested class
+        static int y = 40; // static variable
+
+        static void display() {     // static method
+            System.out.println(x);
+        }
+    }
+
+    static class Hello1 {
+        int y = 40; // instance variable
+
+        public void display() {    // instance method
+            System.out.println(x); 
+        }
+    }
+
+    static void show() {
+        System.out.println(x);
+    }
+
+    public static void main(String[] args) {
+        System.out.println(x);
+        show();
+        Hello.display(); // calling static method of static nested class all element are static so it can access static member of outer class
+
+
+    }
+}

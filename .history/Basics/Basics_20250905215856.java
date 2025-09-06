@@ -1,0 +1,8 @@
+
+public class Basics {
+    static int x = 10;
+    public int y = 20;
+    private int z = 30;
+    
+
+}
